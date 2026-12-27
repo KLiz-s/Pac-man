@@ -11,5 +11,6 @@ add_executable(PacMan
         src/Input.cpp
         src/Renderer.cpp
         src/Player.cpp
+        src/Game.cpp
 )
 target_include_directories(PacMan PRIVATE include)

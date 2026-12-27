@@ -14,6 +14,6 @@ void Player::move(int rowOffset, int colOffset, Board& board) {
     }
 }
 
-void Player::reset() {
+void Player::resetPosition() {
     currentPosition_ = spawnPosition_;
 }

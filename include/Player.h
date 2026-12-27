@@ -8,7 +8,7 @@ public:
         : spawnPosition_(spawnPosition), currentPosition_(spawnPosition) {}
     Position getPosition() const;
     void move(int rowOffset, int colOffset, Board& board);
-    void reset();
+    void resetPosition();
 private:
     Position spawnPosition_;
     Position currentPosition_;
