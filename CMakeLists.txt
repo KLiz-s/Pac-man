@@ -4,4 +4,8 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 add_compile_options(-Wall -Wextra -Wpedantic)
-add_executable(Pac_man src/main.cpp)
+add_executable(PacMan
+        src/main.cpp
+        src/Board.cpp
+        src/Utf8.cpp)
+target_include_directories(PacMan PRIVATE include)
