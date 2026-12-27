@@ -7,5 +7,6 @@ add_compile_options(-Wall -Wextra -Wpedantic)
 add_executable(PacMan
         src/main.cpp
         src/Board.cpp
-        src/Utf8.cpp)
+        src/Utf8.cpp
+        src/Input.cpp)
 target_include_directories(PacMan PRIVATE include)
