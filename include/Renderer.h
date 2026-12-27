@@ -1,6 +1,7 @@
 #pragma once
 
 #include "Board.h"
+#include "Player.h"
 
 class Renderer {
 public:
@@ -8,5 +9,5 @@ public:
 
     void moveCursor(int row, int col) const;
 
-    void renderBoard(const Board& board) const;
+    void renderBoard(const Board& board, const Player& player) const;
 };

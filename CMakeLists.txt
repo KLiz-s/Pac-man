@@ -9,5 +9,7 @@ add_executable(PacMan
         src/Board.cpp
         src/Utf8.cpp
         src/Input.cpp
-        src/Renderer.cpp)
+        src/Renderer.cpp
+        src/Player.cpp
+)
 target_include_directories(PacMan PRIVATE include)
